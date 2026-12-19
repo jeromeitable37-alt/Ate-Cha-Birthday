@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, 9INE Founder! ♡</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="opening-screen" id="openingScreen" aria-label="Birthday opening">
+        <div class="opening-glow"></div>
+        <div class="opening-birthday-decor" aria-hidden="true">
+          <span class="bounce-flower flower-a">✿</span>
+          <span class="bounce-flower flower-b">❀</span>
+          <span class="bounce-flower flower-c">✿</span>
+          <span class="bounce-flower flower-d">❀</span>
+          <span class="bounce-flower flower-e">✿</span>
+          <span class="bounce-flower flower-f">❀</span>
+          <span class="birthday-sparkle sparkle-a">✦</span>
+          <span class="birthday-sparkle sparkle-b">✧</span>
+          <span class="birthday-sparkle sparkle-c">♡</span>
+          <span class="birthday-sparkle sparkle-d">✧</span>
+          <span class="birthday-confetti confetti-a">●</span>
+          <span class="birthday-confetti confetti-b">◆</span>
+          <span class="birthday-confetti confetti-c">●</span>
+          <span class="birthday-confetti confetti-d">◆</span>
+          <span class="winner-burst burst-left" aria-hidden="true">✦</span>
+          <span class="winner-burst burst-right" aria-hidden="true">✧</span>
+          <span class="winner-ribbon ribbon-left" aria-hidden="true">〰</span>
+          <span class="winner-ribbon ribbon-right" aria-hidden="true">〰</span>
+          <span class="winner-shower shower-one" aria-hidden="true">✦　·　◆　✧　●</span>
+          <span class="winner-shower shower-two" aria-hidden="true">♡　✧　●　✦　◆</span>
+        </div>
+        <div class="bloom-ring"><img src="./resources/founder-09.jpg" alt="9INE Founder" /></div>
+        <p class="opening-kicker">A LITTLE SURPRISE FROM 9INE</p>
+        <h2>For our<br><em>birthday queen</em></h2>
+        <p class="opening-copy">A day made brighter because of you.</p>
+        <button class="opening-button" id="enterCelebration">TAP TO BLOOM <span>♡</span></button>
+        <span class="opening-foot">9INE FAMILY · WITH LOVE</span>
+      </div>
+      <section class="video-reveal" id="videoReveal" aria-label="Birthday video greeting" hidden>
+        <div class="video-reveal-glow"></div>
+        <p class="eyebrow">A SPECIAL GREETING FROM 9INE</p>
+        <h2>MADE JUST <em>FOR YOU</em> ♡</h2>
+        <div class="birthday-video-frame">
+          <video id="birthdayVideo" src="./resources/birthday-reveal.mp4" playsinline controls preload="metadata"></video>
+        </div>
+        <p class="video-caption">A little moment, with lots of love.</p>
+        <button class="button button-primary" id="continueFromVideo" type="button">CONTINUE TO CELEBRATION ✦</button>
+      </section>
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="9INE home"
+          ><span class="brand-mark">9</span><span>9INE <i>FAMILY</i></span></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#gallery">THE GALLERY</a>
+          <a href="#letter">A LETTER</a>
+        </nav>
+        <a class="top-cta" href="#surprise">MAKE A WISH <span>↗</span></a>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="live-dot"></span> A SPECIAL DAY FOR OUR QUEEN
+            </p>
+            <p class="pretitle">THE 9INE FAMILY PRESENTS</p>
+            <h1>
+              HAPPY<br /><em>BIRTHDAY</em><span class="hero-star">✦</span>
+            </h1>
+            <div class="hero-rule">
+              <span></span><b>OUR FOUNDER</b><span></span>
+            </div>
+            <p class="hero-note">
+              To the heart behind the name, the strength behind the squad, and
+              the one who makes 9INE feel like family.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#gallery"
+                >EXPLORE HER MOMENTS <span>↓</span></a
+              >
+              <a class="text-link" href="#letter"
+                >READ OUR LETTER <span>↗</span></a
+              >
+            </div>
+            <div class="hero-signature">
+              <span class="signature-line"></span
+              ><span>WITH LOVE, <b>9INE FAM</b></span>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="photo-frame">
+              <div class="photo-tag">THE ONE & ONLY <span>♡</span></div>
+              <img
+                src="./resources/founder-09.jpg"
+                alt="Our 9INE founder"
+                class="hero-photo"
+              />
+              <div class="photo-bottom">
+                <span>9INE FOUNDER</span><span>EST. WITH HEART ✦</span>
+              </div>
+            </div>
+            <div class="floating-sticker sticker-top">
+              BIRTHDAY<br /><b>GIRL ♡</b>
+            </div>
+            <div class="floating-sticker sticker-bottom">
+              <span>✦</span> MAIN CHARACTER<br /><b>ENERGY</b>
+            </div>
+            <span class="spark spark-a">✧</span
+            ><span class="spark spark-b">✦</span
+            ><span class="spark spark-c">✧</span>
+          </div>
+          <div class="hero-index">
+            <span>01</span><span class="index-line"></span
+            ><span>THE CELEBRATION</span>
+          </div>
+        </section>
+
+        <section class="message-strip">
+          <span>♡</span>
+          <p>ONE CLAN. ONE FAMILY. ONE VERY SPECIAL QUEEN.</p>
+          <span>♡</span>
+        </section>
+
+        <section class="gallery-section section-wrap" id="gallery">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+              <h2>HER <em>SPOTLIGHT</em></h2>
+            </div>
+            <p class="section-aside">
+              A collection of moments worth celebrating.<br /><b
+                >Tap a photo to take a closer look.</b
+              >
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <button
+              class="gallery-card card-tall"
+              data-photo="./resources/founder-01.jpg"
+              aria-label="View founder photo 1"
+            >
+              <img
+                src="./resources/founder-01.jpg"
+                alt="Founder smiling in a pink cardigan"
+              /><span class="card-caption">A LITTLE SPARKLE ♡</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-02.jpg"
+              aria-label="View founder photo 2"
+            >
+              <img
+                src="./resources/founder-02.jpg"
+                alt="Founder at a colorful city window"
+              /><span class="card-caption">CITY GIRL MOMENT</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-03.jpg"
+              aria-label="View founder photo 3"
+            >
+              <img
+                src="./resources/founder-03.jpg"
+                alt="Founder posing by a colorful window"
+              /><span class="card-caption">MAIN CHARACTER</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-04.jpg"
+              aria-label="View founder photo 4"
+            >
+              <img
+                src="./resources/founder-04.jpg"
+                alt="Founder in a casual white shirt"
+              /><span class="card-caption">EFFORTLESSLY HER</span>
+            </button>
+            <button
+              class="gallery-card card-wide"
+              data-photo="./resources/founder-05.jpg"
+              aria-label="View founder photo 5"
+            >
+              <img
+                src="./resources/founder-05.jpg"
+                alt="Founder in a black and white outfit"
+              /><span class="card-caption">PRETTY IN HER OWN WAY</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-06.jpg"
+              aria-label="View founder photo 6"
+            >
+              <img
+                src="./resources/founder-06.jpg"                alt="Founder outdoors smiling"
+              /><span class="card-caption">SUNSHINE ENERGY</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-07.jpg"
+              aria-label="View founder photo 7"
+            >
+              <img
+                src="./resources/founder-07.jpg"
+                alt="Founder enjoying a cafe moment"
+              /><span class="card-caption">SWEET LITTLE BREAK</span>
+            </button>
+            <button
+              class="gallery-card"
+              data-photo="./resources/founder-08.jpg"
+              aria-label="View founder photo 8"
+            >
+              <img
+                src="./resources/founder-08.jpg"
+                alt="Founder having a fun food moment"
+              /><span class="card-caption">UNFILTERED JOY</span>
+            </button>
+            <button
+              class="gallery-card card-feature"
+              data-photo="./resources/founder-09.jpg"
+              aria-label="View founder photo 9"
+            >
+              <img
+                src="./resources/founder-09.jpg"
+                alt="Founder in her 9INE esports jersey"
+              /><span class="card-caption"
+                >OUR 9INE QUEEN · ALWAYS THE MVP</span
+              >
+            </button>
+          </div>
+        </section>
+
+        <section class="letter-section" id="letter">
+          <div class="letter-decoration">♡</div>
+          <div class="letter-card">
+            <p class="eyebrow">FROM YOUR 9INE FAMILY</p>
+            <h2>MORE THAN A<br /><em>FOUNDER.</em></h2>
+            <p class="letter-body">
+              Today, we celebrate more than your birthday. We celebrate the
+              person who helped bring 9INE together. Thank you for the passion,
+              the support, the memories, and the heart you share with this clan.
+            </p>
+            <p class="letter-body">
+              May this new chapter bring you happiness, answered prayers,
+              exciting wins, and countless reasons to smile. Keep shining, keep
+              leading, and never forget how appreciated you are.
+            </p>
+            <p class="letter-signoff">
+              With love and respect, <b>9INE FAM ♡</b>
+            </p>
+            <div class="letter-stamp">9INE<br /><span>FOREVER</span></div>
+          </div>
+        </section>
+
+        <section class="surprise-section" id="surprise">
+          <p class="eyebrow">ONE LAST THING...</p>
+          <h2>READY FOR YOUR<br /><em>BIRTHDAY WISH?</em></h2>
+          <p class="surprise-sub">
+            A little love from everyone in the clan, just for you.
+          </p>
+          <button
+            class="button button-primary surprise-button"
+            id="surpriseButton"
+          >
+            OPEN YOUR SURPRISE <span>✦</span>
+          </button>
+          <div class="surprise-note" id="surpriseNote" hidden>
+            <div class="surprise-heart">♡</div>
+            <h3>HAPPY BIRTHDAY, QUEEN!</h3>
+            <p>
+              May your days be as bright as your spirit and your victories
+              bigger than your toughest matches. The whole 9INE family is
+              cheering for you. Keep slaying, Founder! 💗
+            </p>
+            <b>WE GOT YOU. ALWAYS. — 9INE FAM</b>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <a class="brand" href="#home"
+          ><span class="brand-mark">9</span><span>9INE <i>FAMILY</i></span></a
+        >
+        <p>MADE WITH ♡ BY YOUR 9INE FAMILY</p>
+        <span class="footer-year">ONE CLAN. ONE FAMILY.</span>
+      </footer>
+
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="Play birthday music" aria-pressed="false">
+        <span class="music-note">♫</span><span id="musicLabel">MUSIC OFF</span>
+      </button>
+      <dialog class="lightbox" id="lightbox">
+        <button
+          class="lightbox-close"
+          id="closeLightbox"
+          aria-label="Close photo"
+        >
+          ×</button
+        ><img id="lightboxImage" src="" alt="Founder photo enlarged" />
+      </dialog>
+      <script>
+        const openingScreen = document.getElementById('openingScreen');
+        const enterCelebration = document.getElementById('enterCelebration');
+        const videoReveal = document.getElementById('videoReveal');
+        const birthdayVideo = document.getElementById('birthdayVideo');
+        function enterMainCelebration() {
+          birthdayVideo.pause();
+          videoReveal.classList.add('video-reveal--gone');
+          document.body.classList.add('celebration-started');
+          const flash = document.createElement('div');
+          flash.className = 'celebration-flash';
+          document.body.appendChild(flash);
+          window.setTimeout(() => flash.remove(), 1000);
+          window.setTimeout(() => { videoReveal.remove(); openingScreen.remove(); }, 650);
+        }
+        enterCelebration.addEventListener('click', async () => {
+          openingScreen.classList.add('opening-screen--gone');
+          window.setTimeout(() => { openingScreen.hidden = true; }, 650);
+          videoReveal.hidden = false;
+          requestAnimationFrame(() => videoReveal.classList.add('video-reveal--visible'));
+          startBirthdayMusic();
+          try { await birthdayVideo.play(); } catch (error) { birthdayVideo.setAttribute('controls', ''); }
+        });
+        birthdayVideo.addEventListener('ended', enterMainCelebration);
+        document.getElementById('continueFromVideo').addEventListener('click', enterMainCelebration);
+
+        // A recognizable Happy Birthday instrumental, synthesized locally.
+        // Start/resume is called directly from the visitor's tap for mobile browsers.
+        const musicToggle = document.getElementById('musicToggle');
+        const musicLabel = document.getElementById('musicLabel');
+        let musicContext = null;
+        let musicTimer = null;
+        let musicStep = 0;
+        let musicEnabled = false;
+        const beatMs = 520;
+        const melody = [
+          [349.23, 0.85], [349.23, 0.42], [392.00, 1.25], [349.23, 1.25], [466.16, 1.25], [440.00, 2.1],
+          [349.23, 0.85], [349.23, 0.42], [392.00, 1.25], [349.23, 1.25], [523.25, 1.25], [466.16, 2.1],
+          [349.23, 0.85], [349.23, 0.42], [698.46, 1.25], [587.33, 1.25], [466.16, 1.25], [440.00, 1.25], [392.00, 2.1],
+          [622.25, 0.85], [622.25, 0.42], [587.33, 1.25], [466.16, 1.25], [523.25, 1.25], [466.16, 2.1]
+        ];
+        function playBirthdayTone(frequency, duration, volume, wave, when) {
+          if (!musicContext || musicContext.state !== 'running') return;
+          const startAt = when || musicContext.currentTime;
+          const oscillator = musicContext.createOscillator();
+          const envelope = musicContext.createGain();
+          oscillator.type = wave || 'sine';
+          oscillator.frequency.setValueAtTime(frequency, startAt);
+          envelope.gain.setValueAtTime(0.0001, startAt);
+          envelope.gain.linearRampToValueAtTime(volume, startAt + 0.045);
+          envelope.gain.setTargetAtTime(0.0001, startAt + duration * 0.72, Math.max(0.04, duration * 0.12));
+          oscillator.connect(envelope);
+          envelope.connect(musicContext.destination);
+          oscillator.start(startAt);
+          oscillator.stop(startAt + duration + 0.12);
+        }
+        function playMusicStep() {
+          if (!musicEnabled || !musicContext || musicContext.state !== 'running') return;
+          const item = melody[musicStep % melody.length];
+          const now = musicContext.currentTime + 0.025;
+          const duration = item[1] * beatMs / 1000;
+          playBirthdayTone(item[0], duration, 0.23, 'sine', now);
+          playBirthdayTone(item[0] / 2, duration * 0.92, 0.065, 'triangle', now);
+          if (musicStep % 3 === 0) {
+            playBirthdayTone(item[0] * 1.25, Math.min(duration, 0.42), 0.045, 'sine', now + 0.04);
+          }
+          musicStep++;
+        }
+        async function startBirthdayMusic() {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) {
+            musicLabel.textContent = 'AUDIO NOT SUPPORTED';
+            return;
+          }
+          try {
+            if (!musicContext) musicContext = new AudioContextClass();
+            await musicContext.resume();
+            musicEnabled = true;
+            musicToggle.setAttribute('aria-pressed', 'true');
+            musicToggle.setAttribute('aria-label', 'Pause birthday music');
+            musicLabel.textContent = 'MUSIC ON ♫';
+            if (musicTimer) window.clearInterval(musicTimer);
+            playMusicStep();
+            musicTimer = window.setInterval(playMusicStep, beatMs);
+          } catch (error) {
+            musicLabel.textContent = 'TAP TO PLAY';
+          }
+        }
+        function stopBirthdayMusic() {
+          musicEnabled = false;
+          if (musicTimer) window.clearInterval(musicTimer);
+          musicTimer = null;
+          if (musicContext && musicContext.state === 'running') musicContext.suspend();
+          musicToggle.setAttribute('aria-pressed', 'false');
+          musicToggle.setAttribute('aria-label', 'Play birthday music');
+          musicLabel.textContent = 'MUSIC OFF';
+        }
+        musicToggle.addEventListener('click', () => {
+          if (musicEnabled) stopBirthdayMusic();
+          else startBirthdayMusic();
+        });
+
+        // A soft shower of petals and tiny glints keeps the celebration alive.
+        const petalSymbols = ['✿', '✧', '♡', '❀'];
+        for (let i = 0; i < 18; i++) {
+          const petal = document.createElement('span');
+          petal.className = 'ambient-petal';
+          petal.textContent = petalSymbols[i % petalSymbols.length];
+          petal.style.left = ((i * 37) % 100) + '%';
+          petal.style.animationDelay = ((i * 0.73) % 12) + 's';
+          petal.style.animationDuration = (11 + (i % 6) * 2) + 's';
+          document.body.appendChild(petal);
+        }
+
+        const revealObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.gallery-card, .letter-card, .surprise-section h2').forEach(item => {
+          item.classList.add('reveal-on-scroll');
+          revealObserver.observe(item);
+        });
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        document.querySelectorAll('[data-photo]').forEach(card => {
+          card.addEventListener('click', () => {
+            lightboxImage.src = card.dataset.photo;
+            lightbox.showModal();
+          });
+        });
+        document
+          .getElementById('closeLightbox')
+          .addEventListener('click', () => lightbox.close());
+        lightbox.addEventListener('click', event => {
+          if (event.target === lightbox) lightbox.close();
+        });
+        document
+          .getElementById('surpriseButton')
+          .addEventListener('click', () => {
+            const note = document.getElementById('surpriseNote');
+            note.hidden = false;
+            document.getElementById('surpriseButton').textContent =
+              'SURPRISE OPENED ♡';
+            document.getElementById('surpriseButton').disabled = true;
+            for (let i = 0; i < 34; i++) {
+              const confetti = document.createElement('span');
+              confetti.className = 'confetti';
+              confetti.textContent = ['✦', '♡', '✧', '·'][i % 4];
+              confetti.style.left = Math.random() * 100 + 'vw';
+              confetti.style.animationDelay = Math.random() * 0.8 + 's';
+              document.body.appendChild(confetti);
+              setTimeout(() => confetti.remove(), 3200);
+            }
+            note.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+      </script>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
